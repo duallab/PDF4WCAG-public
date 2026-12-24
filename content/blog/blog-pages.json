@@ -3,6 +3,11 @@
   "description": "Explore our Blog & News for expert articles, product updates, and the latest trends about accessibility and PDF technology.",
   "pages": [
     {
+      "title": "2026 with Dual Lab: A Year of Innovation, Accessibility and Open Source",
+      "href": "/blog-news/2026-with-dual-lab",
+      "description": "A Year of Innovation, Accessibility and Open Source"
+    },
+    {
       "title": "Hancom Launches OpenDataLoader Accessure as Open Source Worldwide to Auto-Tag PDFs for Accessibility, Alongside a Commercial Enterprise Edition",
       "href": "/blog-news/accessure-1.0",
       "description": "OpenDataLoader Accessure, the PDF accessibility auto-tagging tool."
